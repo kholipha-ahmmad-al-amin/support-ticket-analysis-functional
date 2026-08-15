@@ -1,0 +1,7 @@
+{
+  "name": "support-ticket-analysis-functional",
+  "title": "Support Ticket Analysis Functional",
+  "description": "Summarizes ticket categories, response time, and resolution rate.",
+  "kind": "python",
+  "index": 28
+}
